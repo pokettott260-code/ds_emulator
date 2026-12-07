@@ -23,4 +23,4 @@ ROMはサーバーへ送信されません。このリポジトリにはROMやBI
 
 ## GitHub Pages
 
-GitHub Pages の公開元を GitHub Actions に設定すると、`.github/workflows/pages.yml` によってこの静的サイトが公開されます。
+GitHub の Settings → Pages で、公開元を `main` ブランチのルート（`/(root)`）に設定すると、この静的サイトが公開されます。
