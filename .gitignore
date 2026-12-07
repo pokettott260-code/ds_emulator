@@ -1,0 +1,14 @@
+# Game and system files must never be committed.
+*.nds
+*.dsi
+*.srl
+*.sav
+*.dsv
+bios7.bin
+bios9.bin
+firmware.bin
+dsi_bios7.bin
+dsi_bios9.bin
+dsi_firmware.bin
+dsi_nand.bin
+dsi_sd_card.bin
